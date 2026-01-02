@@ -1,7 +1,7 @@
 const express = require("express");
 const app=express();
 app.use(express.json());
-let name="Umesh";
+let name="Pradeesh";
 let dept="IT";
 let age =21;
 app.get("/users",(req,res)=>{
@@ -27,4 +27,5 @@ app.put("/users",(req,res)=>{
 });
 app.listen(3000, () => {
   console.log("Server running on http://localhost:3000/users");
+
 });
